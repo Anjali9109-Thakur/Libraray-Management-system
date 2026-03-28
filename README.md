@@ -37,7 +37,7 @@ A comprehensive library management system built with the MERN stack (MongoDB, Ex
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Sahil7898-sahu/Library-Management-System.git
+   git clone https://github.com/Anjali9109-Thakur/Libraray-Management-system.git
    cd library-management
    ```
 
